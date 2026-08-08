@@ -5,6 +5,14 @@ rgs = {
     resource_group_name = "deepak_rg1_uat"
   }
 }
+rgs = {
+  rg2 = {
+    name                = "deepak_rg1_uat1"
+    location            = "East US"
+    resource_group_name = "deepak_rg1_uat"
+  }
+}
+
 
 vnet = {
   vnet1 = {
