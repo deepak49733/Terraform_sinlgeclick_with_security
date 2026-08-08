@@ -1,0 +1,19 @@
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Terraform lock file (optional)
+.terraform.lock.hcl
+
+
+.terraform.lock.hcl
+
+# OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
